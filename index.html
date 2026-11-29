@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="so">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>NovaSpace | Fikrado Cusub</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b1020;
+    color: white;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    border-bottom: 1px solid #ffffff15;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #8b7cff;
+}
+
+nav a {
+    color: #ddd;
+    text-decoration: none;
+    margin-left: 22px;
+}
+
+nav a:hover {
+    color: #8b7cff;
+}
+
+.hero {
+    text-align: center;
+    padding: 100px 20px 80px;
+    background:
+    radial-gradient(circle at top, #31256b, #0b1020 65%);
+}
+
+.tag {
+    display: inline-block;
+    background: #8b7cff20;
+    border: 1px solid #8b7cff60;
+    color: #b9adff;
+    padding: 9px 18px;
+    border-radius: 30px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #9384ff;
+}
+
+.hero p {
+    color: #b7bdd1;
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 650px;
+    margin: auto;
+}
+
+.search-box {
+    margin: 35px auto;
+    display: flex;
+    max-width: 520px;
+    background: #171e33;
+    border: 1px solid #ffffff20;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.search-box input {
+    flex: 1;
+    background: transparent;
+    color: white;
+    padding: 17px;
+    border: none;
+    outline: none;
+    min-width: 0;
+}
+
+.search-box button {
+    background: #7968ff;
+    color: white;
+    border: none;
+    padding: 15px 23px;
+    cursor: pointer;
+}
+
+.search-box button:hover {
+    background: #9588ff;
+}
+
+#result {
+    color: #a99cff;
+    margin-top: 15px;
+}
+
+.main-button {
+    display: inline-block;
+    background: #7968ff;
+    padding: 14px 25px;
+    border-radius: 12px;
+    color: white;
+    text-decoration: none;
+    margin-top: 15px;
+}
+
+.main-button:hover {
+    background: #9588ff;
+}
+
+.section {
+    padding: 60px 8%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-title h2 {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.section-title p {
+    color: #aab1c5;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+}
+
+.card {
+    background: #151c30;
+    border: 1px solid #ffffff12;
+    padding: 28px;
+    border-radius: 18px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #7968ff;
+}
+
+.card .icon {
+    font-size: 35px;
+    margin-bottom: 18px;
+}
+
+.card h3 {
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #aab1c5;
+    line-height: 1.7;
+}
+
+.about {
+    background: #11182a;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.about p {
+    max-width: 650px;
+    margin: 20px auto;
+    color: #aab1c5;
+    line-height: 1.8;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #737d96;
+    border-top: 1px solid #ffffff10;
+}
+
+@media (max-width: 600px) {
+    header {
+        padding: 18px;
+    }
+
+    nav a {
+        margin-left: 10px;
+        font-size: 13px;
+    }
+
+    .hero {
+        padding: 75px 18px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .section {
+        padding: 45px 18px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">NovaSpace ✦</div>
+
+    <nav>
+        <a href="#home">Hoyga</a>
+        <a href="#services">Adeegyada</a>
+        <a href="#about">Nagu saabsan</a>
+    </nav>
+
+</header>
+
+<section class="hero" id="home">
+
+    <div class="tag">✦ Hal-abuurkaaga bilow maanta</div>
+
+    <h1>
+        Ku soo dhawoow <span>NovaSpace</span>
+    </h1>
+
+    <p>
+        Meel ay fikradaha cusub ku kulmaan,
+        aqoontu ku korto, hal-abuurkuna ku bilaabmo.
+        Sahami wax cusub maanta.
+    </p>
+
+    <div class="search-box">
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Maxaad doonaysaa inaad ogaato?"
+        >
+
+        <button onclick="searchNow()">Raadi</button>
+
+    </div>
+
+    <p id="result"></p>
+
+    <a href="#services" class="main-button">
+        Sahami NovaSpace →
+    </a>
+
+</section>
+
+<section class="section" id="services">
+
+    <div class="section-title">
+        <h2>Waxyaabaha aad ka heli karto</h2>
+        <p>Ka bilow safarkaaga aqoonta iyo hal-abuurka.</p>
+    </div>
+
+    <div class="cards">
+
+        <div class="card">
+            <div class="icon">📚</div>
+            <h3>Waxbarasho</h3>
+            <p>
+                Baro aqoon cusub oo kaa caawinaysa
+                inaad horumariso xirfadahaaga.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">💡</div>
+            <h3>Hal-abuur</h3>
+            <p>
+                Soo hel fikrado cusub oo kugu dhiirrigeliya
+                inaad wax cusub samayso.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">💻</div>
+            <h3>Teknoolojiyad</h3>
+            <p>
+                Baro kombiyuutarka, samaynta webka
+                iyo dunida teknoolojiyada.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🚀</div>
+            <h3>Horumar</h3>
+            <p>
+                Kobci fikirkaaga, xirfadahaaga
+                iyo himilooyinkaaga mustaqbalka.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="about" id="about">
+
+    <h2>Nagu saabsan</h2>
+
+    <p>
+        NovaSpace waa goob loogu talagalay fikradaha,
+        waxbarashada iyo hal-abuurka.
+        Ujeeddadeennu waa inaan ku dhiirrigelinno
+        qof kasta inuu wax cusub barto
+        oo uu gaaro himilooyinkiisa.
+    </p>
+
+</section>
+
+<footer>
+    © 2026 NovaSpace | Hal-abuur aan xad lahayn ✦
+</footer>
+
+<script>
+
+function searchNow() {
+
+    let input = document.getElementById("searchInput").value.trim();
+
+    let result = document.getElementById("result");
+
+    if (input === "") {
+
+        result.innerText = "Fadlan qor waxa aad raadinayso.";
+
+    } else {
+
+        result.innerText = "Waxaad raadisay: " + input;
+
+    }
+
+}
+
+document.getElementById("searchInput")
+.addEventListener("keypress", function(event) {
+
+    if (event.key === "Enter") {
+        searchNow();
+    }
+
+});
+
+</script>
+
+</body>
+</html>
